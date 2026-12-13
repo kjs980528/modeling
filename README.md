@@ -8,7 +8,7 @@ Blender에서 여는 법:
 단위와 좌표:
 - **ARCore 방식**(`_arcore`): 미터 단위 실제 크기, y축이 위.
 - **COLMAP 방식**(`_colmap`): 크기는 임의 단위. 2026-12-09의 `_upright` 파일은 바닥(종이) 평면을 y=0, y축을 위로 맞춤. 나머지 COLMAP 파일은 COLMAP 좌표계 그대로라 기울어져 있음.
-- `_overlay.jpg`: 복원한 메시를 사진 위에 겹친 그림. `_turntable.jpg`, `_views.jpg`: 여러 방향에서 렌더한 그림.
+- `_turntable.jpg`, `_views.jpg`: 여러 방향에서 렌더한 그림.
 
 ## 2026-12-07
 
