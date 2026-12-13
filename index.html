@@ -144,7 +144,7 @@ function parseReadme(md) {
   let date = null, header = null;
   for (const raw of md.split('\n')) {
     const line = raw.trim();
-    const h = line.match(/^##\s+(\d{4}-\d{2}-\d{2})/);
+    const h = line.match(/^##\s+(\d{4}-\d{2}-\d{2}|etc)\b/);
     if (h) { date = h[1]; header = null; continue; }
     if (!date || !line.startsWith('|')) continue;
     const cells = line.slice(1, line.endsWith('|') ? -1 : undefined).split('|').map(c => c.trim());
@@ -196,7 +196,8 @@ function renderList() {
     (groups[i < 0 ? '(루트)' : f.path.slice(0, i)] ||= []).push(f);
   }
   const html = [`<button class="item${current === null ? ' sel' : ''}" data-p=""><div class="name"><span class="tag t-doc">안내</span>README</div><div class="sub">전체 설명과 표</div></button>`];
-  for (const g of Object.keys(groups).sort().reverse()) {
+  const isDate = g => /^\d{4}-/.test(g);   // dated folders newest first, other folders after
+  for (const g of Object.keys(groups).sort((x, y) => isDate(y) - isDate(x) || (isDate(x) ? y.localeCompare(x) : x.localeCompare(y)))) {
     html.push(`<div class="date">${g}</div>`);
     for (const f of groups[g]) {
       const [t, cls] = TAG[kindOf(f.path)];
@@ -457,7 +458,7 @@ async function openFromHash() {
     const dims = size ? (metric ? [size.x, size.y, size.z].map(v => (v * 100).toFixed(1)).join(' × ') + ' cm'
                                 : [size.x, size.y, size.z].map(v => v.toPrecision(3)).join(' × ') + ' (COLMAP 임의 단위)') : '';
     document.getElementById('istats').textContent =
-      `꼭짓점 ${counts.v.toLocaleString()}${counts.f ? ` · 면 ${Math.round(counts.f).toLocaleString()}` : ''} · ${fmtSize(f.size)} · 크기 ${dims}`;
+      [`꼭짓점 ${counts.v.toLocaleString()}`, counts.f && `면 ${Math.round(counts.f).toLocaleString()}`, fmtSize(f.size), dims && `크기 ${dims}`].filter(Boolean).join(' · ');
   } catch (e) {
     if (e.name === 'AbortError') return;
     ov.style.display = 'none'; disposeModel();
