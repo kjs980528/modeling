@@ -1,0 +1,13 @@
+{
+  "mesh": "desktop-server\\data\\sessions\\4a64492b90cc4070bd809050ce576832\\reconstructions\\d0bb6fa292ed48de872ded16db43fe11\\work\\openmvs\\refined.ply",
+  "mesh_faces": 531137,
+  "silhouette_iou": {
+    "mean": 0.7594521826013906,
+    "median": 0.7635001970831691,
+    "min": 0.6825817860300619,
+    "p10": 0.7039073144204595,
+    "images": 143
+  },
+  "silhouette_precision_mean": 0.9985264198958633,
+  "silhouette_recall_mean": 0.760303512623788
+}

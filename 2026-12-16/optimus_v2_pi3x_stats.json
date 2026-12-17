@@ -1,0 +1,22 @@
+{
+  "model": "pi3x",
+  "da3_model": null,
+  "pose_cond": true,
+  "no_fit": false,
+  "images": 143,
+  "used": 143,
+  "skipped": [],
+  "depth_model_seconds": 110.05111193656921,
+  "conf_threshold": 0.4485328495502472,
+  "points": 4806386,
+  "mesh_tsdf_faces": 252847,
+  "tsdf_seconds": 56.32962226867676,
+  "depth_fit_median_rel_err": {
+    "median": 0.01361491969105319,
+    "p90": 0.022955865499179558
+  },
+  "depth_raw_median_rel_err": {
+    "median": 0.2511926180849286,
+    "p90": 0.44680042754814775
+  }
+}

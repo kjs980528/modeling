@@ -1,0 +1,13 @@
+{
+  "mesh": "tools\\recon_eval\\results\\2026-12-16_colmap_pi3x_optimusv2\\mesh_tsdf.ply",
+  "mesh_faces": 252847,
+  "silhouette_iou": {
+    "mean": 0.6866672950427267,
+    "median": 0.686382393397524,
+    "min": 0.6248285322359396,
+    "p10": 0.6484095281013328,
+    "images": 143
+  },
+  "silhouette_precision_mean": 0.9758955229256423,
+  "silhouette_recall_mean": 0.6986402980084245
+}

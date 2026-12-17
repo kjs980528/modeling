@@ -1,0 +1,22 @@
+{
+  "model": "vggt_omega",
+  "da3_model": null,
+  "pose_cond": false,
+  "no_fit": false,
+  "images": 143,
+  "used": 143,
+  "skipped": [],
+  "depth_model_seconds": 21.431100845336914,
+  "conf_threshold": 1.0332788467407226,
+  "points": 4696292,
+  "mesh_tsdf_faces": 257777,
+  "tsdf_seconds": 55.894975900650024,
+  "depth_fit_median_rel_err": {
+    "median": 0.013273571689100568,
+    "p90": 0.02569974604942358
+  },
+  "depth_raw_median_rel_err": {
+    "median": 0.7853000380173832,
+    "p90": 0.8287849476670847
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mesh": "desktop-server\\data\\sessions\\4a64492b90cc4070bd809050ce576832\\reconstructions\\d0bb6fa292ed48de872ded16db43fe11\\work\\openmvs_dense\\scene_mesh.ply",
+  "mesh_faces": 562536,
+  "silhouette_iou": {
+    "mean": 0.6584678004978741,
+    "median": 0.6642167156656867,
+    "min": 0.5576923076923077,
+    "p10": 0.5901345535305382,
+    "images": 143
+  },
+  "silhouette_precision_mean": 0.7709578919141344,
+  "silhouette_recall_mean": 0.8202847676113907
+}

@@ -1,0 +1,13 @@
+{
+  "mesh": "tools\\recon_eval\\results\\2026-12-16_colmap_vggtomega_optimusv2\\mesh_tsdf.ply",
+  "mesh_faces": 257777,
+  "silhouette_iou": {
+    "mean": 0.6754382155912438,
+    "median": 0.6789956803455723,
+    "min": 0.594488188976378,
+    "p10": 0.6335905506288745,
+    "images": 143
+  },
+  "silhouette_precision_mean": 0.9760219208100167,
+  "silhouette_recall_mean": 0.6870423618405275
+}
